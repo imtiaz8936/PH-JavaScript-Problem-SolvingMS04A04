@@ -24,7 +24,7 @@ function bestTeam(player1, player2) {
   if (team1Count === team2Count) {
     return "Tie";
   }
-  else if (team1Count > team2Count) {
+  else if (team1Count < team2Count) {
     return player1.name;
   }
   else {
@@ -32,4 +32,5 @@ function bestTeam(player1, player2) {
   }
 }
 
-console.log(bestTeam({ name: "Germany", foul: 10, cardY: 1, cardR: 1 }, [10]));
+console.log(bestTeam({ name: "Brazil", foul: 5, cardY: 1, cardR: 0 },
+{ name: "Argentina", foul: 7, cardY: 0, cardR: 0 }));
